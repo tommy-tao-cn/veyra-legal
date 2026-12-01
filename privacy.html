@@ -65,8 +65,8 @@
   <h2>3. Camera and photo library access</h2>
   <ul>
     <li><strong>Camera.</strong> Required to shoot. Frames are captured and processed on the device.</li>
-    <li><strong>Photo library (add-only).</strong> Used the first time a keeper photo is saved, so the app can add photos to your library. Veyra cannot modify or delete your existing library content through this permission.</li>
-    <li><strong>Photo library (read).</strong> Used to display the photos Veyra has kept, so you can view and manage them inside the app.</li>
+    <li><strong>Photo library (add-only).</strong> Used to save photos to your library — keepers are saved automatically after a review, and you can also save individual temp frames with “Save to Photos”. Through this permission alone Veyra cannot modify or delete anything.</li>
+    <li><strong>Photo library (read &amp; write).</strong> Requested only when you tap “Remove from Photos” in review, which deletes photos Veyra saved from your library. Deletion is limited to photos Veyra saved itself, identified by the asset records it created — never your other library content. Before anything is deleted, iOS shows its own confirmation dialog and the photo’s original file is exported back into Veyra’s storage first.</li>
   </ul>
   <p>All permissions are controlled by iOS and can be revoked at any time in Settings → Veyra. The app does not read your existing photo library beyond what is described above.</p>
 

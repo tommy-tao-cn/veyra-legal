@@ -84,9 +84,12 @@
   <h3>Why can’t I mute the shutter sound completely?</h3>
   <p>In some regions (for example Japan and Korea), local regulations require an audible camera shutter sound, and iOS does not allow any third-party app to suppress it. In those regions Veyra will tell you the system shutter sound cannot be silenced, while all in-app sounds (timer voice, chimes) are still muted everywhere.</p>
 
+  <h3>What does “Remove from Photos” do?</h3>
+  <p>It takes a photo that Veyra saved back out of your library. The photo’s original file is moved back into Veyra’s storage first, so it stays available as a temp frame for the rest of its retention period. iOS always shows its own confirmation dialog before anything is deleted, and Veyra can only remove photos it saved itself — nothing else in your library is touched. This action requires full photo access (read &amp; write).</p>
+
   <h3>Photos are not saving to my library</h3>
   <ul>
-    <li>Check photo access: iOS Settings → Veyra → Photos, and allow “Add Photos Only” or full access.</li>
+    <li>Check photo access: iOS Settings → Veyra → Photos. “Add Photos Only” is enough for saving; “Remove from Photos” in review needs full access (read &amp; write).</li>
     <li>Keepers are saved automatically when you finish a review with the selection confirmed — make sure you tapped Done on the review screen.</li>
     <li>Check free space on your device; shooting is paused when storage is critically low.</li>
   </ul>
