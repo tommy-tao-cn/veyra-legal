@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veyra — App Review Demo Video</title>
+<style>
+  :root{
+    --bg:#F7F4EC; --card:#FFFDF7; --ink:#2F3A33; --muted:#6B7A70;
+    --accent:#3E6B52; --line:#E4DFD3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  main{max-width:680px; margin:0 auto; padding:64px 24px 80px}
+  .badge{
+    display:inline-block; padding:6px 12px; border-radius:999px;
+    background:var(--accent); color:#fff; font-size:13px; letter-spacing:.02em;
+  }
+  h1{font-size:34px; line-height:1.25; margin:20px 0 12px}
+  p.lead{color:var(--muted); margin:0 0 32px}
+  .player{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:16px; margin-bottom:32px;
+  }
+  video{
+    display:block; width:100%; max-height:70vh; border-radius:12px;
+    background:#0b0f0e; margin:0 auto;
+  }
+  h2{font-size:20px; margin:0 0 12px}
+  ol{margin:0; padding-left:22px}
+  ol li{margin-bottom:8px}
+  a.direct{color:var(--accent); font-size:15px}
+  footer{margin-top:40px; color:var(--muted); font-size:14px}
+  footer a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Veyra</span>
+  <h1>App Review Demo Video</h1>
+  <p class="lead">Screen recording captured on a physical iPhone running the latest iOS, beginning with launching the app. It demonstrates the typical user flow of Veyra, a burst camera that runs entirely on-device.</p>
+
+  <div class="player">
+    <video src="review-demo.mp4" controls playsinline preload="metadata"></video>
+  </div>
+
+  <h2>What the recording shows</h2>
+  <ol>
+    <li>First launch and camera permission</li>
+    <li>Shooting a burst set — background analysis runs and keeper photos are saved to Photos automatically (photo library add-only permission)</li>
+    <li>The review screen, opened manually from the camera, with recommended frames pre-selected</li>
+    <li>Comparing two frames side by side</li>
+    <li>Saving an extra frame the user prefers to Photos</li>
+    <li>Removing a system-picked keeper from Photos, with the standard system delete confirmation</li>
+    <li>Shooting with the shutter timer</li>
+    <li>An In-App Purchase that unlocks Pro (up to 3 keepers, 30-frame sets, custom timer, silent shooting), followed by silent shooting in action with the Pro unlock applied</li>
+  </ol>
+
+  <p>
+    Note: the App Store sandbox environment is not available in mainland China, so the purchase in the
+    recording is demonstrated using StoreKit testing in Xcode. The purchase flow, paywall, and entitlement
+    unlocking are identical in production. &quot;Restore Purchases&quot; is available on the paywall at any time.
+  </p>
+
+  <p><a class="direct" href="review-demo.mp4">Open the video file directly (MP4, H.264)</a></p>
+
+  <footer>
+    Contact: <a href="mailto:hellofeedbackdesk@outlook.com">hellofeedbackdesk@outlook.com</a> ·
+    <a href="index.html">Legal &amp; Support</a>
+  </footer>
+</main>
+</body>
+</html>
